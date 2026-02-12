@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>República de Moçambique — Comunicado Oficial</title>
+  <meta name="description" content="Comunicado oficial: Iniciativa Nacional de Apoio Social e Distribuição de Bens — Presidência da República de Moçambique." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#121a2b;
+      --text:#e9eefc;
+      --muted:#b8c4e6;
+      --line:rgba(255,255,255,.10);
+      --accent:#ffd54a;
+      --good:#41d17a;
+      --danger:#ff5a6a;
+      --shadow: 0 18px 50px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1100px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 15% 0%, rgba(255,213,74,.12), transparent 60%),
+        radial-gradient(1000px 500px at 85% 15%, rgba(65,209,122,.10), transparent 60%),
+        linear-gradient(180deg, #070b14 0%, var(--bg) 100%);
+      min-height:100vh;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px 18px 64px}
+    header{
+      position:sticky; top:0; z-index:20;
+      backdrop-filter: blur(10px);
+      background: rgba(7,11,20,.65);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar{max-width:var(--max); margin:0 auto; padding:14px 18px; display:flex; align-items:center; gap:14px}
+    .crest{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, rgba(255,213,74,.18), rgba(65,209,122,.12));
+      border: 1px solid var(--line);
+      display:grid; place-items:center;
+      font-weight:800;
+    }
+    .brand{line-height:1.1}
+    .brand strong{display:block; font-size:14px; letter-spacing:.2px}
+    .brand span{display:block; font-size:12px; color:var(--muted)}
+    nav{margin-left:auto; display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end}
+    nav a{
+      text-decoration:none;
+      padding:9px 12px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      font-size:12px;
+      color:var(--muted);
+      background: rgba(255,255,255,.03);
+    }
+    nav a:hover{border-color: rgba(255,255,255,.20); color:var(--text)}
+    .hero{padding:34px 0 18px}
+    .tag{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size:12px;
+    }
+    .tag b{color:var(--accent)}
+    h1{margin:14px 0 10px; font-size:34px; line-height:1.1}
+    .sub{color:var(--muted); font-size:16px; max-width:72ch}
+    .grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+      margin-top:18px;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      h1{font-size:30px}
+    }
+    .card{
+      border:1px solid var(--line);
+      background: rgba(18,26,43,.70);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .card .pad{padding:18px}
+    .media{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+      padding:14px;
+      border-top:1px solid var(--line);
+      background: rgba(255,255,255,.02);
+    }
+    .media img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius: 14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+    }
+    .kpi{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+      margin-top:12px;
+    }
+    .mini{
+      border:1px solid var(--line);
+      border-radius:16px;
+      background: rgba(255,255,255,.03);
+      padding:12px;
+    }
+    .mini .t{font-size:12px; color:var(--muted)}
+    .mini .v{font-size:14px; margin-top:6px}
+    .btns{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+    .btn{
+      text-decoration:none;
+      padding:11px 14px;
+      border-radius: 12px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      font-size:13px;
+      display:inline-flex; align-items:center; gap:10px;
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(255,213,74,.18), rgba(255,213,74,.08));
+      border-color: rgba(255,213,74,.35);
+    }
+    .btn:hover{border-color: rgba(255,255,255,.22)}
+    section{margin-top:16px}
+    h2{margin:0 0 10px; font-size:18px}
+    ul{margin:10px 0 0 18px; color:var(--muted)}
+    .callout{
+      border-left: 4px solid var(--danger);
+      background: rgba(255,90,106,.08);
+      border-top:1px solid rgba(255,90,106,.25);
+      border-right:1px solid rgba(255,90,106,.18);
+      border-bottom:1px solid rgba(255,90,106,.18);
+      padding:14px 14px 14px 12px;
+      border-radius: 16px;
+      color: var(--text);
+    }
+    .callout p{margin:6px 0 0; color: var(--muted)}
+    .ok{
+      border-left-color: var(--good);
+      background: rgba(65,209,122,.08);
+      border-top-color: rgba(65,209,122,.25);
+      border-right-color: rgba(65,209,122,.18);
+      border-bottom-color: rgba(65,209,122,.18);
+    }
+    .faq details{
+      border:1px solid var(--line);
+      border-radius:16px;
+      background: rgba(255,255,255,.03);
+      padding:12px 14px;
+      margin-top:10px;
+    }
+    .faq summary{cursor:pointer; color:var(--text); font-weight:600}
+    .faq p{margin:10px 0 0; color:var(--muted)}
+    footer{
+      margin-top:22px;
+      border-top:1px solid var(--line);
+      padding-top:16px;
+      color:var(--muted);
+      font-size:12px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .smalllinks{display:flex; gap:10px; flex-wrap:wrap}
+    .smalllinks a{color:var(--muted); text-decoration:none}
+    .smalllinks a:hover{color:var(--text)}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="bar">
+      <div class="crest">RM</div>
+      <div class="brand">
+        <strong>República de Moçambique</strong>
+        <span>Presidência da República — Página informativa</span>
+      </div>
+
+      <nav>
+        <a href="#comunicado">Comunicado</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#implementacao">Implementação</a>
+        <a href="#seguranca">Segurança</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero" id="comunicado">
+      <div class="tag">📢 <b>Comunicado Oficial</b> • Informação pública</div>
+      <h1>Iniciativa Nacional de Apoio Social e Distribuição de Bens</h1>
+      <p class="sub">
+        A Presidência da República informa o lançamento de uma iniciativa de apoio social,
+        destinada a reforçar a proteção social e apoiar famílias em situação de vulnerabilidade,
+        em coordenação com os órgãos governamentais competentes e as autoridades locais.
+      </p>
+
+      <div class="btns">
+        <!-- ضع هنا روابط رسمية حقيقية فقط -->
+        <a class="btn primary" href="https://presidencia.gov.mz/" target="_blank" rel="noopener">Canal oficial da Presidência →</a>
+        <a class="btn" href="https://portaldogoverno.gov.mz/" target="_blank" rel="noopener">Portal do Governo →</a>
+        <a class="btn" href="#seguranca">Ver aviso de segurança →</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="pad">
+            <h2>Mensagem institucional</h2>
+            <p class="muted" style="margin:0">
+              Esta página tem caráter exclusivamente informativo. Quaisquer procedimentos,
+              critérios, calendários e locais de distribuição serão divulgados apenas por canais
+              governamentais reconhecidos.
+            </p>
+
+            <div class="kpi">
+              <div class="mini">
+                <div class="t">Entidade</div>
+                <div class="v">Presidência da República</div>
+              </div>
+              <div class="mini">
+                <div class="t">Tipo</div>
+                <div class="v">Comunicado público</div>
+              </div>
+              <div class="mini">
+                <div class="t">Abrangência</div>
+                <div class="v">Nacional (por província)</div>
+              </div>
+              <div class="mini">
+                <div class="t">Atualizações</div>
+                <div class="v">Apenas canais oficiais</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- صور: استبدل الروابط بالصور التي لديك/أو روابط رسمية -->
+          <div class="media" aria-label="Galeria">
+            <img src="https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=1200&q=60" alt="Cerimónia oficial (imagem ilustrativa)" />
+            <img src="https://images.unsplash.com/photo-1520975958225-02a23b6f0c3c?auto=format&fit=crop&w=1200&q=60" alt="Apoio comunitário (imagem ilustrativa)" />
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=60" alt="Reunião institucional (imagem ilustrativa)" />
+            <img src="https://images.unsplash.com/photo-1604882737277-6c0f55b3bd2c?auto=format&fit=crop&w=1200&q=60" alt="Distribuição organizada (imagem ilustrativa)" />
+          </div>
+          <div class="pad">
+            <p class="muted" style="margin:0;font-size:12px">
+              Nota: As imagens acima são ilustrativas. Substitua por fotografias oficiais autorizadas, caso disponíveis.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="pad">
+            <h2 id="objetivos">Objetivos</h2>
+            <ul>
+              <li>Reforçar a proteção social e a coesão nacional</li>
+              <li>Apoiar famílias em situação de vulnerabilidade</li>
+              <li>Promover transparência, equidade e boa governação</li>
+              <li>Coordenar a execução com estruturas administrativas locais</li>
+            </ul>
+
+            <section id="implementacao">
+              <h2 style="margin-top:16px">Implementação</h2>
+              <p class="muted" style="margin:0">
+                A execução será conduzida em coordenação com autoridades provinciais e instituições competentes,
+                conforme cronogramas e critérios oficialmente divulgados.
+              </p>
+            </section>
+
+            <section id="seguranca" style="margin-top:16px">
+              <h2>Segurança e autenticidade</h2>
+
+              <div class="callout">
+                <strong>Atenção: Evite fraudes e páginas não oficiais</strong>
+                <p>
+                  Não forneça dados pessoais/financeiros através de links recebidos por SMS, WhatsApp, redes sociais ou e-mails
+                  não verificados. Utilize somente canais institucionais oficiais.
+                </p>
+              </div>
+
+              <div class="callout ok" style="margin-top:10px">
+                <strong>Recomendação</strong>
+                <p>
+                  Confirme sempre a informação em domínios oficiais do Governo/Presidência e em comunicados institucionais.
+                </p>
+              </div>
+            </section>
+
+            <section id="faq" class="faq" style="margin-top:16px">
+              <h2>Perguntas frequentes</h2>
+
+              <details>
+                <summary>Existe registo online?</summary>
+                <p>
+                  Qualquer procedimento oficial será anunciado exclusivamente pelos canais governamentais reconhecidos.
+                  Esta página não recolhe dados.
+                </p>
+              </details>
+
+              <details>
+                <summary>Há alguma taxa associada?</summary>
+                <p>Não. Não efetue pagamentos a terceiros relacionados com esta iniciativa.</p>
+              </details>
+
+              <details>
+                <summary>Como saber datas e locais?</summary>
+                <p>
+                  As datas, locais e critérios serão divulgados apenas por comunicados oficiais e autoridades locais competentes.
+                </p>
+              </details>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div>© <span id="year"></span> Presidência da República — República de Moçambique</div>
+        <div class="smalllinks">
+          <a href="https://presidencia.gov.mz/" target="_blank" rel="noopener">Presidência</a>
+          <a href="https://portaldogoverno.gov.mz/" target="_blank" rel="noopener">Governo</a>
+          <a href="#seguranca">Aviso</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
